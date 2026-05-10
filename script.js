@@ -5,99 +5,141 @@ const escapeHtml = (unsafe) =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
+/** Inline **bold** for experience bullets — data is authored here, escape everything */
+function highlightToHtml(text) {
+  const parts = String(text).split(/(\*\*[^*]+\*\*)/g);
+  return parts
+    .map((part) =>
+      part.startsWith("**") && part.endsWith("**")
+        ? `<strong>${escapeHtml(part.slice(2, -2))}</strong>`
+        : escapeHtml(part)
+    )
+    .join("");
+}
+
 const profile = {
   name: "Diego Solís",
   headline:
-    "Operations & product-minded leader turning support tooling, data, and AI into scalable impact.",
+    "Product manager shaping trip experience at Getaround—shipping with an operator’s eye for feasibility, risk, and service quality.",
   shortBio:
-    "Based in Paris, I blend customer operations depth with product-style discovery—shipping improvements across Zendesk, Intercom, phone systems, and pragmatic AI while keeping KPIs honest and teams aligned.",
+    "Trip Experience PM at Getaround, mentored by our Head of Product, in a role that stays tethered to Operations reality—so roadmap bets respect contact-centre feasibility. Previously I owned Tools & Reporting for Customer Ops (Zendesk ↔ Intercom, telephony, automations, reporting, pragmatic AI)—which now informs how I prioritize trip UX and rollout risk.",
   linkedinUrl: "https://www.linkedin.com/in/diego-sol%C3%ADs-a8a01862/",
   githubUrl: "https://github.com/Diego-Solis-pm",
   cvUrl: "./assets/diego-solis-cv.pdf",
   footerText: `© ${new Date().getFullYear()} Diego Solís`,
 };
 
-/** Short chips under the headline */
+const dailyLegendAppStoreUrl =
+  "https://apps.apple.com/fr/app/dailylegend/id6762129713";
+
 const heroFacts = [
-  "Tools & Reporting @ Getaround",
-  "Zendesk ↔ Intercom migrations",
-  "Automation & pragmatic AI",
-  "Cross-functional ops + Product",
+  "Product Manager · Trip Experience (Getaround)",
+  "Mentorship from Head of Product",
+  "Shipped DailyLegend on the App Store",
+  "Ops-informed PM (+ Nebesta AI CS rollout)",
 ];
 
-/** Right-hand “snapshot” column */
 const heroSnapshot = [
-  { label: "Now", text: "Operations Manager — Tools & Reporting at Getaround" },
-  { label: "Strengths", text: "Workflow design, tooling, reporting, AI / no‑code efficiencies" },
+  {
+    label: "Now",
+    text: "Product Manager — Trip Experience squad (~4 months)",
+  },
+  {
+    label: "Highlighted impact",
+    text: "Nebesta AI CS — ~5% of inbound contacts fully contained",
+  },
   { label: "Based in", text: "Paris, France" },
-  { label: "Languages", text: "Spanish (native) · English (fluent) · French (professional)" },
+  {
+    label: "Languages",
+    text: "Spanish · English · French (professional)",
+  },
 ];
 
-/** Story pillars */
+const dailyLegendSpotlight = {
+  bullets: [
+    "End-to-end ownership: framing the job-to-be-done, shaping flows, shipping to the App Store, iterating from feedback.",
+    "Shows roadmap muscle on a constrained surface—tradeoffs, sequencing, polish, and launch readiness under uncertainty.",
+    "Pairs well on applications with larger programs: Trip Experience ownership + measurable AI containment at Getaround.",
+  ],
+};
+
 const story = [
   {
-    title: "From the front line to tools & reporting",
+    title: "Operator instinct → product craft",
     description:
-      "I progressed from Customer Care Associate (Comdata) to Senior Customer Support Manager—then Operations Manager, Tools & Reporting at Getaround. That path keeps empathy for customers and agents in every tooling decision.",
+      "I grew via frontline and CS leadership into Operations Manager, Tools & Reporting at Getaround—migrations across Zendesk/Intercom, telephony, workflows, automation, and executive-ready reporting at real scale. That context is now a forcing function when I prioritize trip experience deliveries.",
   },
   {
-    title: "What I optimize for",
+    title: "Trip Experience PM today",
     description:
-      "Smoother workflows, clearer reporting for leadership, and careful adoption of automation and AI—including no‑code—to deflect inbound volume responsibly while lifting CSAT and agent experience.",
+      "For ~four months I’ve been Product Manager on the Trip Experience squad, coached by our Head of Product. The mandate is textbook PM discovery and delivery—with a purposeful foot in Operations so we never optimise the roadmap in a vacuum away from agents and customers.",
   },
   {
-    title: "Learning & trajectory",
+    title: "Proof beyond the employer context",
     description:
-      "I formalized PM practice at NOE Product Management School (Paris, 2025), building on postgraduate leadership studies (Greenwich, Sydney) and business administration at Universidad del Desarrollo (Santiago). Open to collaborators who value disciplined ops and sharp product instincts.",
+      "NOE Product Management School (Paris, 2025) sharpened methodologies; Greenwich (Sydney) and UDD (Santiago) anchor stakeholder fluency. **DailyLegend** is my tangible 0→1 artifact recruiters can poke at while we discuss roadmap judgment.",
   },
 ];
 
 const strengths = [
   {
-    title: "Operational scale with product taste",
+    title: "Discovery that converts into decisions",
     blurb:
-      "I prioritize problems that unblock teams at scale—from migration planning (Zendesk ⇄ Intercom) to tightening workflows that touch tens of thousands of weekly contacts.",
+      "Clarify the problem space, articulate success signals early, synthesize inputs from Ops/Design/Eng, land crisp decisions—with notes hiring managers can audit.",
   },
   {
-    title: "Data that leaders actually use",
+    title: "Execution that survives operations",
     blurb:
-      "I translate operational reality into KPIs and reporting that drive decisions—not vanity charts—surfacing trends by geography, satisfaction, volume, and root causes.",
+      "Rollouts include escalation logic, tooling adoption, QA with agents, integrations, and phased release—experience earned from owning CS platforms at volume.",
   },
   {
-    title: "Collaboration across the org chart",
+    title: "Partners & pragmatic AI programs",
     blurb:
-      "Comfortable aligning Product, CX, Legal, Finance, Marketing, QA, and account teams behind customer outcomes and pragmatic tradeoffs.",
+      "Ran cross-company cycles with vendors (e.g. **Nebesta**) to embed AI-assisted customer service with governance, QA, measurable containment—not vanity demos.",
   },
   {
-    title: "Responsible AI & tooling",
+    title: "Metrics hiring teams can verify",
     blurb:
-      "I evaluate AI and automation with clear impact targets—including contact deflection, quality, CSAT—not hype.",
+      "Pair qualitative intuition with KPI stories (containment %, funnel completion, servicing load, CS signals) so narratives stay anchored in outcomes.",
   },
 ];
 
 const skillTags = [
-  "Customer operations leadership",
-  "Product discovery mindset",
-  "Zendesk · Intercom",
-  "Reporting & KPIs",
-  "Workflow automation",
-  "Voice / telephony stacks",
-  "Cross-functional facilitation",
-  "Product management toolkit",
+  "Trip experience product management",
+  "Roadmapping & prioritization",
+  "Stakeholder & exec alignment",
+  "Vendor-led AI deployments",
+  "Zendesk · Intercom ecosystems",
+  "Measurement & KPI instrumentation",
+  "Operations ↔ Product partnership",
+  "Shipped consumer app · DailyLegend",
 ];
 
 const experience = [
   {
+    role: "Product Manager — Trip Experience",
+    company: "Getaround",
+    period: "2026 — Present (~4 mo.)",
+    summary:
+      "PM for Trip Experience—including discovery, roadmap shaping, squad execution—with Head-of-Product mentorship and intentional connectivity back to Operational constraints.",
+    highlights: [
+      "Partner across design, engineering, operations, analytics, and business counterparts to translate traveler friction into prioritized releases.",
+      "Lead with empathy for Ops reality: escalation paths, policy edge cases, tooling constraints, staffing impacts—integrated into specs and phased releases.",
+      "Flagship Ops/Product initiative: collaborated with vendor **Nebesta** to launch AI-assisted customer-service capabilities; automation now resolves **around 5% of inbound contacts** **fully** (contained without human escalation).",
+      "Use containment and quality KPIs—as well as traveler CSAT—to communicate impact to leadership and iterate responsibly.",
+    ],
+  },
+  {
     role: "Operations Manager — Tools & Reporting",
     company: "Getaround",
-    period: "2023 — Present",
+    period: "2023 — early 2026",
     summary:
-      "Own tooling, integrations, and reporting for high-volume Customer Operations—balancing agent experience with leadership visibility.",
+      "Owned Customer Operations tooling integrations, workflows, automation, telephony readiness, analytics, and stakeholder reporting—the foundation preceding the Trip Experience pivot.",
     highlights: [
-      "Partner closely with Product to prioritize initiatives that materially improve Operations workflows.",
-      "Design automations & workflows across 10+ ops teams—reducing friction for agents and customers.",
-      "Ship AI / no‑code solutions with measurable aims (e.g. contact deflection, CSAT lift) alongside traditional tooling.",
-      "Operate large-scale workflows (examples from CV scope: tens of thousands of weekly contacts across channels including voice).",
+      "Co-authored operational requirements alongside Product counterparts for tooling programs spanning 10+ CS teams.",
+      "Delivered pragmatic automation stacks (including no-code pathways) aligning deflection ambitions with qualitative guardrails.",
+      "Instrumented KPI views that leadership leaned on weekly; tightened collaboration with finance, CX, QA, partner teams.",
+      "Created runway for Trip Experience roadmap work—including vendor-sponsored AI integrations that scaled past experiments into production containment.",
     ],
   },
   {
@@ -105,11 +147,10 @@ const experience = [
     company: "Getaround",
     period: "2020 — 2023",
     summary:
-      "Led service performance with a focus on quality, scalability, and cross-functional improvement programs.",
+      "Scaled qualitative programs, tooling uptake, analytics cadences, and cross-region consistency for Getaround renters and owners.",
     highlights: [
-      "Analyzed contact drivers and satisfaction patterns to pinpoint operational improvements.",
-      "Facilitated workshops that connected tools, policies, and processes across departments.",
-      "Worked with stakeholders from Product through Account Management to improve the holistic user experience.",
+      "Diagnosed contact drivers continuously to reorder backlog conversations with Product and Policy owners.",
+      "Facilitated cross-functional intensives marrying Marketing, Legal, Finance, Product, and Account teams behind customer-visible fixes.",
     ],
   },
   {
@@ -117,10 +158,8 @@ const experience = [
     company: "Comdata",
     period: "2019 — 2020",
     summary:
-      "Delivered attentive post-sales customer support while gathering insight that informs process and tooling decisions.",
-    highlights: [
-      "Daily follow-through with users and structured information capture for downstream analysis.",
-    ],
+      "Delivered conscientious post-sales support while structuring intel that informed managers about recurring failure modes.",
+    highlights: ["Maintained granular follow-through and surfaced insights that matured into tooling opportunities."],
   },
 ];
 
@@ -139,21 +178,21 @@ const educationItems = [
   },
 ];
 
-const projects = [
+const portfolioCards = [
   {
     name: "DailyLegend",
     description:
-      "iOS fitness app shipped to the App Store—end-to-end from concept to publication.",
-    link: "https://apps.apple.com/fr/app/dailylegend/id6762129713",
-    tags: ["iOS", "Product", "App Store"],
-    linkLabel: "View on App Store",
+      "Highlighted above—a consumer app I took from ambiguity to App Store readiness. Useful when interviewers ask for “something you shipped end-to-end.”",
+    link: dailyLegendAppStoreUrl,
+    tags: ["End-to-end", "Portfolio centerpiece", "App Store live"],
+    linkLabel: "View App Store listing",
   },
   {
     name: "GitHub",
     description:
-      "Code, experiments, and side projects adjacent to operations and product work.",
+      "Side builds and forks near ops/product tooling—a window into how I collaborate with engineers.",
     link: profile.githubUrl,
-    tags: ["Engineering mindset", "Build in public"],
+    tags: ["Experiments", "Technical collaboration"],
     linkLabel: "Open GitHub profile",
   },
 ];
@@ -161,12 +200,12 @@ const projects = [
 const posts = [
   {
     title: "Featured LinkedIn post",
-    summary: "Thoughts shared on LinkedIn—open for the full post and replies.",
+    summary: "Trip experience, tooling, AI, or broader PM reflections—tap through for nuance.",
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7406979437738631168/",
   },
   {
     title: "Featured LinkedIn post",
-    summary: "Additional thread from recent activity.",
+    summary: "Follow-up thread illustrating how I write about launches, tradeoffs, and lessons learned.",
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7457699836352659456/",
   },
 ];
@@ -192,6 +231,7 @@ setLink("linkedin-main-link", profile.linkedinUrl);
 setLink("footer-linkedin", profile.linkedinUrl);
 setLink("footer-github", profile.githubUrl);
 setLink("footer-cv", profile.cvUrl);
+setLink("dailylegend-cta-hero", dailyLegendAppStoreUrl);
 
 const linkedInHandle = profile.linkedinUrl.replace(/\/$/, "").split("/").pop() || "";
 setLink(
@@ -201,6 +241,39 @@ setLink(
 
 const cvDownload = document.getElementById("cv-download");
 if (cvDownload) cvDownload.href = profile.cvUrl;
+
+const spotlightHtml = `
+  <article class="spotlight-card">
+    <p class="spotlight-kicker">Featured product • interview artifact</p>
+    <h2 id="spotlight-heading" class="spotlight-title">DailyLegend — consumer app shipped start to finish</h2>
+    <p class="spotlight-lead">${escapeHtml(
+      "Fitness companion on iOS demonstrating how I frame a customer problem, scope releases, iterate from feedback, and carry a narrative through launch—parallel evidence to Trip Experience + AI containment milestones at Getaround."
+    )}</p>
+    <div class="spotlight-metrics" role="presentation">
+      <div class="spotlight-metric">
+        <strong>Live</strong>
+        <span>Public App Store listing (FR storefront)</span>
+      </div>
+      <div class="spotlight-metric">
+        <strong>Evidence</strong>
+        <span>0→1 product craft you can inspect</span>
+      </div>
+    </div>
+    <ul class="spotlight-bullets">${dailyLegendSpotlight.bullets
+      .map((b) => `<li>${escapeHtml(b)}</li>`)
+      .join("")}</ul>
+    <div class="spotlight-actions">
+      <a class="btn btn-primary" href="${dailyLegendAppStoreUrl.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">${escapeHtml(
+        "Open App Store listing"
+      )}</a>
+      <a class="btn btn-secondary" href="#work">${escapeHtml("See condensed portfolio strip")}</a>
+    </div>
+  </article>
+  <p class="spotlight-caption">${escapeHtml(
+    "Talking track for PM interviews: DailyLegend showcases taste + execution on a nimble footprint; Trip Experience showcases squad PM work; Nebesta / AI containment showcases vendor partnership with quantified containment (~5%)."
+  )}</p>`;
+
+document.getElementById("dailylegend-root").innerHTML = spotlightHtml;
 
 document.getElementById("hero-tags").innerHTML = heroFacts
   .map((t) => `<li>${escapeHtml(t)}</li>`)
@@ -214,20 +287,23 @@ document.getElementById("hero-snapshot").innerHTML = heroSnapshot
   .join("");
 
 document.getElementById("story-items").innerHTML = story
-  .map(
-    (item, i) => `
+  .map((item, i) => {
+    const body = item.description.includes("**")
+      ? `<p>${highlightToHtml(item.description)}</p>`
+      : `<p>${escapeHtml(item.description)}</p>`;
+    return `
     <article class="story-card">
       <span class="story-step" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
       <h3>${escapeHtml(item.title)}</h3>
-      <p>${escapeHtml(item.description)}</p>
-    </article>`
-  )
+      ${body}
+    </article>`;
+  })
   .join("");
 
 document.getElementById("strength-list").innerHTML = strengths
   .map(
     (s) =>
-      `<div class="strength-item"><h3>${escapeHtml(s.title)}</h3><p>${escapeHtml(s.blurb)}</p></div>`
+      `<div class="strength-item"><h3>${highlightToHtml(s.title)}</h3><p>${highlightToHtml(s.blurb)}</p></div>`
   )
   .join("");
 
@@ -247,7 +323,7 @@ document.getElementById("timeline").innerHTML = experience
         </header>
         <p class="timeline-summary">${escapeHtml(job.summary)}</p>
         <ul class="timeline-highlights">
-          ${job.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
+          ${job.highlights.map((h) => `<li>${highlightToHtml(h)}</li>`).join("")}
         </ul>
       </article>
     </li>`
@@ -264,7 +340,7 @@ document.getElementById("education-list").innerHTML = educationItems
   )
   .join("");
 
-document.getElementById("projects-list").innerHTML = projects
+document.getElementById("projects-list").innerHTML = portfolioCards
   .map(
     (project) => `
     <article class="project-card">

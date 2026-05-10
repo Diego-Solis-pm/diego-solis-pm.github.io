@@ -348,6 +348,110 @@ body {
   line-height: 1.45;
 }
 
+/* DailyLegend spotlight */
+.spotlight-section {
+  padding: 2.75rem 0;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--purple-soft) 80%, transparent) 0%, var(--cream) 38%, var(--cream-dark) 100%);
+}
+
+.spotlight-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.95fr);
+  gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: center;
+}
+
+.spotlight-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  border: 1px solid color-mix(in srgb, var(--purple) 18%, var(--line));
+  box-shadow: var(--shadow);
+  padding: clamp(1.35rem, 3vw, 1.85rem);
+}
+
+.spotlight-kicker {
+  margin: 0 0 0.75rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+}
+
+.spotlight-title {
+  font-family: var(--font-display);
+  font-weight: 650;
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.spotlight-lead {
+  margin: 0 0 1.1rem;
+  color: var(--muted);
+}
+
+.spotlight-bullets {
+  margin: 0 0 1.35rem;
+  padding-left: 1.25rem;
+  color: var(--ink-soft);
+}
+
+.spotlight-bullets li {
+  margin-bottom: 0.5rem;
+}
+
+.spotlight-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.spotlight-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.35rem;
+}
+
+.spotlight-metric {
+  min-width: 8.5rem;
+  padding: 0.95rem 1rem;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--purple-soft), var(--accent-soft));
+  border: 1px solid var(--line);
+}
+
+.spotlight-metric strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--ink);
+}
+
+.spotlight-metric span {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.spotlight-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.spotlight-caption {
+  margin: 0;
+  padding: 0.75rem 0.95rem;
+  border-left: 3px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 0 10px 10px 0;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+
 /* Sections */
 .section {
   padding: 3.25rem 0;
@@ -786,6 +890,10 @@ body {
 }
 
 @media (max-width: 880px) {
+  .spotlight-inner {
+    grid-template-columns: 1fr;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
   }
