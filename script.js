@@ -19,9 +19,9 @@ function highlightToHtml(text) {
 
 const profile = {
   name: "Diego Solís",
-  headline: "**Trip Experience PM**, Getaround · **Ops-grounded**, **measurable** launches.",
+  headline: "**Trip Experience PM**, Getaround · **Ops-grounded** · **measurable** outcomes.",
   shortBio:
-    "**HoP mentorship** · **Trip squad** · **Nebesta** AI CS (**~5% inbound fully contained**) · shipped **DailyLegend** on App Store.",
+    "**Head of Product** mentorship · **Trip Experience** squad · **Nebesta** AI (**~5% inbound fully contained**) · shipped **DailyLegend**.",
   linkedinUrl: "https://www.linkedin.com/in/diego-sol%C3%ADs-a8a01862/",
   githubUrl: "https://github.com/Diego-Solis-pm",
   cvUrl: "./assets/diego-solis-cv.pdf",
@@ -31,15 +31,10 @@ const profile = {
 const dailyLegendAppStoreUrl =
   "https://apps.apple.com/fr/app/dailylegend/id6762129713";
 
-const heroFacts = [
-  "Trip PM (~4 mo)",
-  "HoP mentor",
-  "DailyLegend live",
-  "Nebesta · AI CS · ~5%",
-];
+const heroFacts = ["Trip PM (~4 mo)", "Head of Product mentor", "DailyLegend live", "Nebesta AI · ~5%"];
 
 const heroSnapshot = [
-  { label: "Now", text: "**PM** · **Trip Experience** squad" },
+  { label: "Now", text: "**PM** · **Trip squad** · **Head of Product** mentorship" },
   { label: "Win", text: "**~5%** contacts **fully automated** (**Nebesta**)" },
   { label: "City", text: "**Paris**" },
   { label: "Lang", text: "**ES · EN · FR**" },
@@ -55,7 +50,8 @@ const story = [
   },
   {
     title: "**Trip** squad · today",
-    description: "**HoP mentorship** · **discovery + ship** · one foot always in **Ops**.",
+    description:
+      "**Head of Product mentorship** · **discovery + ship** · one foot in **Ops**.",
   },
   {
     title: "**Proof** you can tap",
@@ -89,7 +85,8 @@ const experience = [
     role: "Product Manager — Trip Experience",
     company: "Getaround",
     period: "2026 — Present (~4 mo.)",
-    summary: "**HoP-guided** squad PM · **Trip journey** bets · anchored in live **Ops**.",
+    summary:
+      "**Head of Product** mentorship · squad PM on **trip journey** bets · tethered to **Ops** realities.",
     highlights: [
       "**Roadmap & delivery** with design, eng, **Ops**, data.",
       "**Nebesta** AI CS — **~5%** of inbound contacts **resolved end-to-end** (no escalation).",
