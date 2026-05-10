@@ -348,6 +348,51 @@ body {
   line-height: 1.45;
 }
 
+.hero-dl dd strong {
+  color: var(--accent-strong);
+  font-weight: 750;
+}
+
+.section-sub strong {
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.1rem;
+}
+
+.chip-keyword {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  border-radius: 999px;
+  padding: 0.32rem 0.65rem;
+}
+
+.spotlight-lead-strong {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  line-height: 1.45;
+  margin: 0 0 1rem;
+}
+
+.spotlight-lead-strong strong,
+.spotlight-title strong,
+.timeline-summary strong,
+.project-card h3 strong {
+  color: var(--accent-strong);
+  font-weight: 750;
+}
+
 /* DailyLegend spotlight */
 .spotlight-section {
   padding: 2.75rem 0;
@@ -444,12 +489,17 @@ body {
 
 .spotlight-caption {
   margin: 0;
-  padding: 0.75rem 0.95rem;
-  border-left: 3px solid color-mix(in srgb, var(--accent) 60%, transparent);
-  background: rgba(255, 255, 255, 0.7);
-  border-radius: 0 10px 10px 0;
-  font-size: 0.93rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 0.9rem;
+  font-weight: 600;
   color: var(--muted);
+  line-height: 1.4;
+}
+
+.spotlight-caption strong {
+  color: var(--ink);
 }
 
 /* Sections */
@@ -496,7 +546,7 @@ body {
 
 .section-sub {
   margin: 0;
-  font-size: 1.06rem;
+  font-size: 0.97rem;
   color: var(--muted);
 }
 
@@ -548,6 +598,11 @@ body {
   color: var(--muted);
 }
 
+.story-card p strong {
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
 /* Strengths */
 .strength-grid {
   display: grid;
@@ -563,14 +618,22 @@ body {
 }
 
 .strength-item h3 {
-  margin: 0 0 0.4rem;
-  font-size: 1.08rem;
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  letter-spacing: -0.015em;
   color: var(--ink);
 }
 
 .strength-item p {
   margin: 0;
   color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+.strength-item h3 strong,
+.strength-item p strong {
+  color: var(--accent-strong);
 }
 
 .skills-wrap {
@@ -680,18 +743,22 @@ body {
 }
 
 .timeline-summary {
-  margin: 0 0 0.85rem;
+  margin: 0 0 0.65rem;
   color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.5;
 }
 
 .timeline-highlights {
   margin: 0;
   padding-left: 1.15rem;
   color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.5;
 }
 
 .timeline-highlights li {
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.4rem;
 }
 
 .timeline-highlights li:last-child {
@@ -772,6 +839,8 @@ body {
   margin: 0;
   flex-grow: 1;
   color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.5;
 }
 
 .project-card > a {
