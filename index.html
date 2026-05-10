@@ -6,73 +6,142 @@
     <title>Diego Solís | Professional Story</title>
     <meta
       name="description"
-      content="Diego Solís — Operations and product-minded leader at Getaround, Paris. Story, creations, LinkedIn, and CV."
+      content="Diego Solís — Operations and product-minded leader at Getaround, Paris. Background, strengths, experience, and work."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;550;650&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="hero">
-      <nav class="nav container">
-        <p class="logo" id="logo-name">Diego Solís</p>
-        <div class="nav-links">
-          <a id="github-header-link" href="#" target="_blank" rel="noreferrer">GitHub</a>
-          <a id="linkedin-header-link" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
-        </div>
-      </nav>
-      <section class="container hero-content">
-        <p class="eyebrow">Professional Story</p>
-        <h1 id="headline">Building useful products and sharing what I learn.</h1>
-        <p id="short-bio" class="lead"></p>
-        <div class="hero-actions">
-          <a id="linkedin-main-link" class="btn btn-primary" href="#" target="_blank" rel="noreferrer"
-            >View LinkedIn Profile</a
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#top" id="logo-name" aria-label="Top of page">Diego Solís</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#strengths">Strengths</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Work</a>
+          <a href="#linkedin-section">LinkedIn</a>
+        </nav>
+        <div class="header-actions">
+          <a id="github-header-link" class="nav-pill" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          <a id="linkedin-header-link" class="nav-pill nav-pill-accent" href="#" target="_blank" rel="noreferrer"
+            >LinkedIn</a
           >
-          <a id="cv-download" class="btn btn-secondary" href="#" download="Diego-Solis-CV.pdf"
-            >Download CV (PDF)</a
-          >
-          <a href="#creations" class="btn btn-secondary">See My Work</a>
         </div>
-      </section>
+      </div>
     </header>
 
-    <main>
-      <section id="story" class="section container">
-        <h2>My Professional Journey</h2>
-        <div id="story-items" class="story-grid"></div>
-      </section>
+    <section class="hero" id="top" aria-labelledby="headline">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Operations · Product mindset · Paris</p>
+          <h1 id="headline">Operations & product-minded leader turning support tooling, data, and AI into scalable impact.</h1>
+          <p id="short-bio" class="lead"></p>
+          <ul class="hero-tags" id="hero-tags" aria-label="Quick facts"></ul>
+          <div class="hero-actions">
+            <a id="linkedin-main-link" class="btn btn-primary" href="#" target="_blank" rel="noreferrer"
+              >LinkedIn profile</a
+            >
+            <a id="cv-download" class="btn btn-secondary" href="#" download="Diego-Solis-CV.pdf">Download CV</a>
+            <a href="#experience" class="btn btn-ghost">View experience</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Snapshot">
+          <p class="hero-card-label">At a glance</p>
+          <dl class="hero-dl" id="hero-snapshot"></dl>
+        </aside>
+      </div>
+    </section>
 
-      <section id="creations" class="section section-alt">
+    <main id="main">
+      <section id="about" class="section">
         <div class="container">
-          <h2>Things I Have Created</h2>
-          <div id="projects-list" class="cards-grid"></div>
+          <header class="section-head">
+            <h2 class="section-title">My journey in a few beats</h2>
+            <p class="section-sub">
+              Plain language beats jargon: here’s how I grew, what I care about today, and how I keep learning.
+            </p>
+          </header>
+          <div id="story-items" class="story-cards"></div>
         </div>
       </section>
 
-      <section id="linkedin" class="section container">
-        <h2>LinkedIn Highlights</h2>
-        <div id="linkedin-highlights" class="highlight-grid"></div>
+      <section id="strengths" class="section section-tint">
+        <div class="container">
+          <header class="section-head">
+            <h2 class="section-title">What I’m strong at</h2>
+            <p class="section-sub">
+              The skills I rely on daily—combining ops depth with product-style discovery and measured outcomes.
+            </p>
+          </header>
+          <div id="strength-list" class="strength-grid"></div>
+          <div class="skills-wrap">
+            <h3 class="skills-heading">Toolkit & themes</h3>
+            <ul id="skill-chips" class="skill-chips" aria-label="Skills and tools"></ul>
+          </div>
+        </div>
       </section>
 
-      <section id="posts" class="section section-alt">
+      <section id="experience" class="section">
         <div class="container">
-          <div class="section-row">
-            <h2>Recent LinkedIn Posts</h2>
-            <a id="all-posts-link" href="#" target="_blank" rel="noreferrer">See all on LinkedIn</a>
+          <header class="section-head">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-sub">Roles where I scaled support, tooling, reporting, and cross-team alignment.</p>
+          </header>
+          <div id="timeline" class="timeline"></div>
+
+          <div class="education-block">
+            <h3 class="edu-title">Education & learning</h3>
+            <ul id="education-list" class="edu-list"></ul>
           </div>
+        </div>
+      </section>
+
+      <section id="work" class="section section-tint">
+        <div class="container">
+          <header class="section-head">
+            <h2 class="section-title">Things I’ve shipped</h2>
+            <p class="section-sub">Products and public work that complement my day job in operations.</p>
+          </header>
+          <div id="projects-list" class="project-grid"></div>
+        </div>
+      </section>
+
+      <section id="linkedin-section" class="section">
+        <div class="container">
+          <header class="section-head section-head-row">
+            <div>
+              <h2 class="section-title">On LinkedIn</h2>
+              <p class="section-sub">
+                Highlights from my posts and activity—jump in for full context and discussion.
+              </p>
+            </div>
+            <a id="all-posts-link" class="btn btn-outline" href="#" target="_blank" rel="noreferrer"
+              >All activity</a
+            >
+          </header>
           <div id="posts-list" class="posts-grid"></div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container">
+      <div class="container footer-inner">
         <p id="footer-text"></p>
+        <div class="footer-links">
+          <a id="footer-linkedin" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a id="footer-github" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a id="footer-cv" href="#">CV (PDF)</a>
+        </div>
       </div>
     </footer>
 
