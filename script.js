@@ -5,7 +5,6 @@ const escapeHtml = (unsafe) =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
-/** Inline **bold** — authored here; escapes non-bold segments */
 function highlightToHtml(text) {
   const parts = String(text).split(/(\*\*[^*]+\*\*)/g);
   return parts
@@ -19,9 +18,9 @@ function highlightToHtml(text) {
 
 const profile = {
   name: "Diego Solís",
-  headline: "**Trip Experience PM**, Getaround · **Ops-grounded** · **measurable** outcomes.",
+  headline: "**Trip Experience PM** at **Getaround**.",
   shortBio:
-    "**Head of Product** mentorship · **Trip Experience** squad · **Nebesta** AI (**~5% inbound fully contained**) · shipped **DailyLegend**.",
+    "**Head of Product** mentorship · **Nebesta** AI (**~5%** inbound fully contained) · shipped **DailyLegend**.",
   linkedinUrl: "https://www.linkedin.com/in/diego-sol%C3%ADs-a8a01862/",
   githubUrl: "https://github.com/Diego-Solis-pm",
   cvUrl: "./assets/diego-solis-cv.pdf",
@@ -31,126 +30,101 @@ const profile = {
 const dailyLegendAppStoreUrl =
   "https://apps.apple.com/fr/app/dailylegend/id6762129713";
 
-const heroFacts = ["Trip PM (~4 mo)", "Head of Product mentor", "DailyLegend live", "Nebesta AI · ~5%"];
+const heroFacts = ["Trip PM", "Head of Product mentor", "DailyLegend live", "Nebesta · ~5%"];
 
 const heroSnapshot = [
-  { label: "Now", text: "**PM** · **Trip squad** · **Head of Product** mentorship" },
-  { label: "Win", text: "**~5%** contacts **fully automated** (**Nebesta**)" },
-  { label: "City", text: "**Paris**" },
-  { label: "Lang", text: "**ES · EN · FR**" },
+  { label: "Role", text: "**PM** · **Trip squad**" },
+  { label: "Impact", text: "**~5%** fully automated (**Nebesta**)" },
+  { label: "Location", text: "**Paris**" },
+  { label: "Languages", text: "**ES · EN · FR**" },
 ];
 
-const dailyLegendKeywords = ["0→1 iOS", "App Store shipped", "PM artifact", "Post-launch iteration"];
+const dailyLegendKeywords = ["0→1 iOS", "App Store", "PM proof", "Shipped"];
 
 const story = [
   {
-    title: "**Ops scale** → PM",
-    description:
-      "CS lead → **Tools & Reporting** (**Zendesk/Intercom**, voice, KPIs)—Trip decisions stay rooted in feasibility.",
+    title: "**Ops** → **PM**",
+    description: "CS → **Tools & Reporting** (**Zendesk/Intercom**)—Trip bets stay feasible.",
   },
   {
-    title: "**Trip** squad · today",
-    description:
-      "**Head of Product mentorship** · **discovery + ship** · one foot in **Ops**.",
+    title: "**Trip squad** now",
+    description: "**Head of Product** mentorship · **discovery + ship** · foot in **Ops**.",
   },
   {
-    title: "**Proof** you can tap",
-    description: "**DailyLegend** · **NOE PM** ’25 · **Greenwich · UDD** · details in CV.",
+    title: "**Proof**",
+    description: "**DailyLegend** · **NOE PM** '25 · full story in CV.",
   },
 ];
 
 const strengths = [
-  {
-    title: "**Clarity → decisions**",
-    blurb: "Frames, signals, stakeholder sync—readable artifacts fast.",
-  },
-  {
-    title: "**Shipping in Ops reality**",
-    blurb: "Escalations, QA with agents—rollouts survive contact centres.",
-  },
-  {
-    title: "**Partner AI · metrics**",
-    blurb: "**Nebesta** program → containment % you can cite.",
-  },
-  {
-    title: "**Interview numbers**",
-    blurb: "**CSAT** + **automation coverage**—not vibes alone.",
-  },
+  { title: "**Clarity**", blurb: "Frames → decisions fast." },
+  { title: "**Ops reality**", blurb: "Rollouts that survive contact centres." },
+  { title: "**AI + vendors**", blurb: "**Nebesta** → cited containment %." },
+  { title: "**Metrics**", blurb: "**CSAT** + automation coverage." },
 ];
 
-const skillTags = ["Trip UX", "Roadmaps", "**Nebesta** AI", "Zendesk/Intercom", "Containment %", "Ops × PM"];
+const skillTags = ["Trip UX", "Roadmaps", "Nebesta AI", "Zendesk", "Containment", "Ops × PM"];
 
 const experience = [
   {
     role: "Product Manager — Trip Experience",
     company: "Getaround",
-    period: "2026 — Present (~4 mo.)",
-    summary:
-      "**Head of Product** mentorship · squad PM on **trip journey** bets · tethered to **Ops** realities.",
+    period: "2026 — Present",
+    summary: "**Head of Product** mentorship · **trip journey** · tethered to **Ops**.",
     highlights: [
-      "**Roadmap & delivery** with design, eng, **Ops**, data.",
-      "**Nebesta** AI CS — **~5%** of inbound contacts **resolved end-to-end** (no escalation).",
+      "**Roadmap & delivery** with design, eng, **Ops**.",
+      "**Nebesta** AI — **~5%** inbound **end-to-end** (no escalation).",
     ],
   },
   {
     role: "Operations Manager — Tools & Reporting",
     company: "Getaround",
-    period: "2023 — early 2026",
-    summary: "**Stack owner**: workflows, integrations, reporting—**10+ Ops teams**.",
+    period: "2023 — 2026",
+    summary: "**Stack owner** · **10+ Ops teams** · runway for **Trip PM** + **AI**.",
     highlights: [
-      "**Prioritisation** loops with Product · exec dashboards ops trust.",
-      "Foundation for **Trip PM** pivot + **scaled AI containment**.",
+      "Exec dashboards · **Product** prioritisation loops.",
     ],
   },
   {
     role: "Senior Customer Support Manager",
     company: "Getaround",
     period: "2020 — 2023",
-    summary: "**Contact drivers → backlog** dialogues with Product + policy partners.",
+    summary: "**Contact drivers** → **Product** backlog.",
     highlights: [],
   },
   {
     role: "Customer Care Associate",
     company: "Comdata",
     period: "2019 — 2020",
-    summary: "**Frontline CS** funneling structured insight upwards.",
+    summary: "**Frontline CS** → structured insight.",
     highlights: [],
   },
 ];
 
 const educationItems = [
-  { bold: "NOE", detail: "**PM bootcamp** · Paris · **2025**" },
-  { bold: "Greenwich", detail: "**Leadership** MSc · Sydney · **2017—2019**" },
-  { bold: "UDD", detail: "**Business admin** · Santiago · **2009—2013**" },
+  { bold: "NOE", detail: "PM · Paris · **2025**" },
+  { bold: "Greenwich", detail: "**2017—2019**" },
+  { bold: "UDD", detail: "**2009—2013**" },
 ];
 
 const portfolioCards = [
   {
-    name: "**DailyLegend**",
-    description:
-      "**0→1** consumer app · best artifact when recruiters ask **“what shipped?”**.",
-    link: dailyLegendAppStoreUrl,
-    tags: ["Spotlight ↑", "iOS"],
-    linkLabel: "App Store",
-  },
-  {
-    name: "**GitHub**",
-    description: "Side repos—**velocity + collaboration signal** beside eng teammates.",
+    name: "GitHub",
+    description: "Side builds · **eng collaboration** signal.",
     link: profile.githubUrl,
-    tags: ["Build"],
-    linkLabel: "GitHub",
+    linkLabel: "Open →",
   },
 ];
 
 const posts = [
   {
-    title: "Post · 1",
-    summary: "PM / Ops snippets.",
+    title: "Post 01",
+    summary: "PM / Ops notes.",
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7406979437738631168/",
   },
   {
-    title: "Post · 2",
-    summary: "Launches · lessons.",
+    title: "Post 02",
+    summary: "Launches & lessons.",
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7457699836352659456/",
   },
 ];
@@ -192,36 +166,23 @@ setLink(
 const cvDownload = document.getElementById("cv-download");
 if (cvDownload) cvDownload.href = profile.cvUrl;
 
-const spotlightHtml = `
-  <article class="spotlight-card">
-    <p class="spotlight-kicker">${highlightToHtml("Featured · **fast scan**")}</p>
-    <h2 id="spotlight-heading" class="spotlight-title">${highlightToHtml("**DailyLegend** · iOS")}</h2>
-    <p class="spotlight-lead-strong">${highlightToHtml(
-      "**Portfolio artifact** · **concept → ship → iterate** · pairs with **Trip PM** narrative."
-    )}</p>
-    <div class="chip-row" aria-label="Keywords">${dailyLegendKeywords
-      .map((k) => `<span class="chip-keyword">${escapeHtml(k)}</span>`)
-      .join("")}</div>
-    <div class="spotlight-metrics" role="presentation">
-      <div class="spotlight-metric">
-        <strong>Live</strong>
-        <span>${highlightToHtml("**App Store** · FR storefront")}</span>
-      </div>
-      <div class="spotlight-metric">
-        <strong>Shows</strong>
-        <span>${highlightToHtml("**0→1** judgement you can probe")}</span>
-      </div>
+document.getElementById("dailylegend-root").innerHTML = `
+  <article class="featured-card">
+    <div>
+      <p class="featured-kicker">Featured</p>
+      <h2 id="spotlight-heading" class="featured-title">${highlightToHtml("**DailyLegend**")}</h2>
+      <p class="featured-desc">${highlightToHtml(
+        "**iOS** · **concept → ship → iterate** — portfolio proof beside **Trip PM** work."
+      )}</p>
+      <div class="featured-chips">${dailyLegendKeywords
+        .map((k) => `<span>${escapeHtml(k)}</span>`)
+        .join("")}</div>
     </div>
-    <div class="spotlight-actions">
-      <a class="btn btn-primary" href="${dailyLegendAppStoreUrl.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">App Store</a>
-      <a class="btn btn-secondary" href="#work">Portfolio strip</a>
+    <div class="featured-cta">
+      <p class="featured-metric"><strong>Live</strong> App Store</p>
+      <a class="featured-link" href="${dailyLegendAppStoreUrl.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">View listing →</a>
     </div>
-  </article>
-  <p class="spotlight-caption">${highlightToHtml(
-    "**One-liner:** **Trip PM** · **~5% Nebesta containment** · **DailyLegend shipped**."
-  )}</p>`;
-
-document.getElementById("dailylegend-root").innerHTML = spotlightHtml;
+  </article>`;
 
 document.getElementById("hero-tags").innerHTML = heroFacts
   .map((t) => `<li>${escapeHtml(t)}</li>`)
@@ -229,28 +190,31 @@ document.getElementById("hero-tags").innerHTML = heroFacts
 
 document.getElementById("hero-snapshot").innerHTML = heroSnapshot
   .map(
-    (row) =>
-      `<div><dt>${escapeHtml(row.label)}</dt><dd>${highlightToHtml(row.text)}</dd></div>`
+    (row) => `
+    <li>
+      <span class="stat-label">${escapeHtml(row.label)}</span>
+      <span class="stat-value">${highlightToHtml(row.text)}</span>
+    </li>`
   )
   .join("");
 
 document.getElementById("story-items").innerHTML = story
-  .map((item, i) => {
-    const titleHtml = highlightToHtml(item.title);
-    const body = `<p>${highlightToHtml(item.description)}</p>`;
-    return `
-    <article class="story-card">
-      <span class="story-step" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
-      <h3>${titleHtml}</h3>
-      ${body}
-    </article>`;
-  })
+  .map(
+    (item) => `
+    <article class="about-card">
+      <h3>${highlightToHtml(item.title)}</h3>
+      <p>${highlightToHtml(item.description)}</p>
+    </article>`
+  )
   .join("");
 
 document.getElementById("strength-list").innerHTML = strengths
   .map(
-    (s) =>
-      `<div class="strength-item"><h3>${highlightToHtml(s.title)}</h3><p>${highlightToHtml(s.blurb)}</p></div>`
+    (s) => `
+    <div class="signal-item">
+      <h4>${highlightToHtml(s.title)}</h4>
+      <p>${highlightToHtml(s.blurb)}</p>
+    </div>`
   )
   .join("");
 
@@ -261,58 +225,48 @@ document.getElementById("skill-chips").innerHTML = skillTags
 document.getElementById("timeline").innerHTML = experience
   .map(
     (job) => `
-    <li class="timeline-item">
-      <article class="timeline-card">
-        <header>
-          <h3 class="timeline-role">${escapeHtml(job.role)}</h3>
-          <p class="timeline-company">${escapeHtml(job.company)}</p>
-          <p class="timeline-period">${escapeHtml(job.period)}</p>
-        </header>
-        <p class="timeline-summary">${highlightToHtml(job.summary)}</p>
+    <li class="exp-item">
+      <div class="exp-meta">
+        <span class="company">${escapeHtml(job.company)}</span>
+        ${escapeHtml(job.period)}
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">${escapeHtml(job.role)}</h3>
+        <p class="exp-summary">${highlightToHtml(job.summary)}</p>
         ${
           job.highlights.length
-            ? `<ul class="timeline-highlights">${job.highlights
-                .map((h) => `<li>${highlightToHtml(h)}</li>`)
-                .join("")}</ul>`
+            ? `<ul class="exp-bullets">${job.highlights.map((h) => `<li>${highlightToHtml(h)}</li>`).join("")}</ul>`
             : ""
         }
-      </article>
+      </div>
     </li>`
   )
   .join("");
 
 document.getElementById("education-list").innerHTML = educationItems
-  .map(
-    (e) => `
-    <li>
-      <span class="edu-bullet" aria-hidden="true"></span>
-      <span><strong>${escapeHtml(e.bold)}</strong> — ${highlightToHtml(e.detail)}</span>
-    </li>`
-  )
+  .map((e) => `<li><strong>${escapeHtml(e.bold)}</strong> ${highlightToHtml(e.detail)}</li>`)
   .join("");
 
 document.getElementById("projects-list").innerHTML = portfolioCards
   .map(
     (project) => `
-    <article class="project-card">
+    <article class="work-card">
       <h3>${highlightToHtml(project.name)}</h3>
       <p>${highlightToHtml(project.description)}</p>
-      <ul class="project-tags">${project.tags.map((t) => `<li>${highlightToHtml(t)}</li>`).join("")}</ul>
       <a href="${project.link.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">${escapeHtml(
-        project.linkLabel ?? "Visit"
+        project.linkLabel ?? "Open"
       )}</a>
     </article>`
   )
   .join("");
 
 document.getElementById("posts-list").innerHTML = posts
-  .map((post, i) => {
-    const suffix = posts.filter((p) => p.title === post.title).length > 1 ? ` (${i + 1})` : "";
-    return `
+  .map(
+    (post) => `
     <article class="post-card">
-      <h3>${escapeHtml(post.title)}${suffix}</h3>
+      <h3>${escapeHtml(post.title)}</h3>
       <p>${escapeHtml(post.summary)}</p>
-      <a href="${post.url.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">LinkedIn</a>
-    </article>`;
-  })
+      <a href="${post.url.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">Read →</a>
+    </article>`
+  )
   .join("");
