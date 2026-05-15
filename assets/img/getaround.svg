@@ -1,0 +1,6 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" rx="12" fill="#1B4FBF"/>
+  <!-- G letterform -->
+  <path d="M26.5 18C22.358 18 19 21.358 19 25.5C19 29.642 22.358 33 26.5 33C29.1 33 31.4 31.6 32.7 29.5H26.5V26.5H36V25.5C36 21.358 31.642 18 26.5 18Z" fill="white"/>
+  <rect x="26.5" y="25.5" width="9.5" height="3" rx="1" fill="white"/>
+</svg>

@@ -1,272 +1,280 @@
-const escapeHtml = (unsafe) =>
-  String(unsafe)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+const escapeHtml = (s) =>
+  String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
 
-function highlightToHtml(text) {
-  const parts = String(text).split(/(\*\*[^*]+\*\*)/g);
-  return parts
-    .map((part) =>
-      part.startsWith("**") && part.endsWith("**")
-        ? `<strong>${escapeHtml(part.slice(2, -2))}</strong>`
-        : escapeHtml(part)
+function richText(text) {
+  return String(text)
+    .split(/(\*\*[^*]+\*\*)/g)
+    .map((p) =>
+      p.startsWith('**') && p.endsWith('**')
+        ? `<strong>${escapeHtml(p.slice(2, -2))}</strong>`
+        : escapeHtml(p)
     )
-    .join("");
+    .join('');
 }
 
+/* ─── Content ──────────────────────────────────────────── */
+
 const profile = {
-  name: "Diego Solís",
-  headline: "**Trip Experience PM** at **Getaround**.",
-  shortBio:
-    "**Head of Product** mentorship · **Nebesta** AI (**~5%** inbound fully contained) · shipped **DailyLegend**.",
-  linkedinUrl: "https://www.linkedin.com/in/diego-sol%C3%ADs-a8a01862/",
-  githubUrl: "https://github.com/Diego-Solis-pm",
-  cvUrl: "./assets/diego-solis-cv.pdf",
-  footerText: `© ${new Date().getFullYear()} Diego Solís`,
+  name: 'Diego Solís',
+  title: 'Product Manager',
+  location: 'Paris, France',
+  bio: '**Trip Experience PM** at **Getaround** — working at the intersection of ops and product. Shipped **0km mileage detection** flow to eliminate ~80 false-positive ops tasks per week. **Implemented with Nebesta**, an AI CS layer containing **15% of inbound** end-to-end. Shipped **DailyLegend** (live on the App Store). Previously ran Tools & Reporting for 10+ Ops teams across **EU and US**.',
+  linkedinUrl: 'https://www.linkedin.com/in/diego-sol%C3%ADs-a8a01862/',
+  githubUrl: 'https://github.com/Diego-Solis-pm',
+  cvUrl: './assets/Diego-Solis-CV.pdf',
 };
 
-const dailyLegendAppStoreUrl =
-  "https://apps.apple.com/fr/app/dailylegend/id6762129713";
-
-const heroFacts = ["Trip PM", "Head of Product mentor", "DailyLegend live", "Nebesta · ~5%"];
-
-const heroSnapshot = [
-  { label: "Role", text: "**PM** · **Trip squad**" },
-  { label: "Impact", text: "**~5%** fully automated (**Nebesta**)" },
-  { label: "Location", text: "**Paris**" },
-  { label: "Languages", text: "**ES · EN · FR**" },
-];
-
-const dailyLegendKeywords = ["0→1 iOS", "App Store", "PM proof", "Shipped"];
-
-const story = [
-  {
-    title: "**Ops** → **PM**",
-    description: "CS → **Tools & Reporting** (**Zendesk/Intercom**)—Trip bets stay feasible.",
-  },
-  {
-    title: "**Trip squad** now",
-    description: "**Head of Product** mentorship · **discovery + ship** · foot in **Ops**.",
-  },
-  {
-    title: "**Proof**",
-    description: "**DailyLegend** · **NOE PM** '25 · full story in CV.",
-  },
-];
-
-const strengths = [
-  { title: "**Clarity**", blurb: "Frames → decisions fast." },
-  { title: "**Ops reality**", blurb: "Rollouts that survive contact centres." },
-  { title: "**AI + vendors**", blurb: "**Nebesta** → cited containment %." },
-  { title: "**Metrics**", blurb: "**CSAT** + automation coverage." },
-];
-
-const skillTags = ["Trip UX", "Roadmaps", "Nebesta AI", "Zendesk", "Containment", "Ops × PM"];
+const introTags = ['Trip Squad PM', 'Paris', 'ES · EN · FR'];
 
 const experience = [
   {
-    role: "Product Manager — Trip Experience",
-    company: "Getaround",
-    period: "2026 — Present",
-    summary: "**Head of Product** mentorship · **trip journey** · tethered to **Ops**.",
+    company: 'Getaround',
+    logo: 'assets/img/getaround.png',
+    period: '2026 — Present',
+    role: 'Product Manager — Trip Experience',
+    summary: '**Head of Product** mentorship · driving the **trip journey** with design and eng · rooted in **Ops** reality.',
     highlights: [
-      "**Roadmap & delivery** with design, eng, **Ops**.",
-      "**Nebesta** AI — **~5%** inbound **end-to-end** (no escalation).",
+      '**Roadmap & delivery** across trip start, in-trip, and return flows.',
+      '**0km mileage detection** — shipped trigger logic and a manual reading toggle so the ops team can resolve faulty device reads without generating ~80 false-positive tasks per week.',
     ],
   },
   {
-    role: "Operations Manager — Tools & Reporting",
-    company: "Getaround",
-    period: "2023 — 2026",
-    summary: "**Stack owner** · **10+ Ops teams** · runway for **Trip PM** + **AI**.",
+    company: 'Getaround',
+    logo: 'assets/img/getaround.png',
+    period: '2023 — 2026',
+    role: 'Operations Manager — Tools & Reporting',
+    summary: '**Stack owner** for **10+ Ops teams** · built dashboards and tooling that created the runway for the **Trip PM** transition.',
     highlights: [
-      "Exec dashboards · **Product** prioritisation loops.",
+      '**Nebesta** AI — **15%** of inbound CS handled end-to-end, no escalation.',
+      'Exec reporting and **Product** prioritisation loops.',
+      'Rolled out **Intercom**, **Zendesk**, and internal automation tooling across **EU and US**.',
     ],
   },
   {
-    role: "Senior Customer Support Manager",
-    company: "Getaround",
-    period: "2020 — 2023",
-    summary: "**Contact drivers** → **Product** backlog.",
+    company: 'Getaround',
+    logo: 'assets/img/getaround.png',
+    period: '2020 — 2023',
+    role: 'Senior Customer Support Manager',
+    summary: 'Translated **contact drivers** into **Product** backlog. Managed CS quality across EU and US markets.',
     highlights: [],
   },
   {
-    role: "Customer Care Associate",
-    company: "Comdata",
-    period: "2019 — 2020",
-    summary: "**Frontline CS** → structured insight.",
+    company: 'Comdata',
+    logo: 'assets/img/comdata.jpeg',
+    period: '2019 — 2020',
+    role: 'Customer Care Associate',
+    summary: '**Frontline CS** experience that became the foundation for ops and product decisions.',
     highlights: [],
   },
 ];
 
-const educationItems = [
-  { bold: "NOE", detail: "PM · Paris · **2025**" },
-  { bold: "Greenwich", detail: "**2017—2019**" },
-  { bold: "UDD", detail: "**2009—2013**" },
+const education = [
+  { year: '2025', school: 'NOE — Product Management School', degree: 'Product Management Bootcamp', detail: 'Paris, France' },
+  { year: '2017 – 2019', school: 'University of Greenwich', degree: 'Management and Leadership', detail: 'Sydney, Australia' },
+  { year: '2009 – 2013', school: 'Universidad del Desarrollo (UDD)', degree: 'Business and Administration', detail: 'Santiago, Chile' },
 ];
 
-const portfolioCards = [
+const skills = [
   {
-    name: "GitHub",
-    description: "Side builds · **eng collaboration** signal.",
-    link: profile.githubUrl,
-    linkLabel: "Open →",
+    category: 'Product',
+    tags: ['Roadmapping', 'Discovery', 'Trip UX', 'CSAT', 'User research', 'Prioritisation'],
+  },
+  {
+    category: 'Tools',
+    tags: ['Zendesk', 'Intercom', 'Notion', 'Amplitude', 'Figma', 'Google Sheets / Apps Script'],
+  },
+  {
+    category: 'AI & Automation',
+    tags: ['Nebesta AI', 'n8n', 'GPT-4o', 'Claude Code', 'Containment metrics', 'Workflow automation'],
+  },
+  {
+    category: 'Languages',
+    tags: ['Spanish (native)', 'English (fluent)', 'French (fluent)'],
   },
 ];
 
-const posts = [
+const projects = [
   {
-    title: "Post 01",
-    summary: "PM / Ops notes.",
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7406979437738631168/",
+    badge: 'iOS · Live on App Store',
+    name: 'DailyLegend',
+    description: '0→1 iOS app built with **SwiftUI**. Daily quote from an iconic legend — with a full bio pulled from **Wikipedia**, book recommendations and connections generated via **Claude API**, a weekly quiz challenge, and a 9am notification to start the day. Shipped solo to the **App Store** in 2026.',
+    chips: ['SwiftUI', 'App Store', '0→1', 'Solo PM+Dev', 'Claude API'],
+    linkLabel: 'View on App Store →',
+    linkUrl: 'https://apps.apple.com/fr/app/dailylegend/id6762129713',
+    screenshots: [
+      { src: 'assets/img/dailylegend-1.png', alt: 'DailyLegend — Daily quote home screen' },
+      { src: 'assets/img/dailylegend-2.png', alt: 'DailyLegend — Explore library with legend cards' },
+      { src: 'assets/img/dailylegend-3.png', alt: 'DailyLegend — Legend detail with quote and biography' },
+    ],
   },
   {
-    title: "Post 02",
-    summary: "Launches & lessons.",
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7457699836352659456/",
+    badge: 'iOS · Live on App Store',
+    name: 'Bump',
+    description: '0→1 iOS pregnancy companion built with **SwiftUI** and **Swift 6**. Designed for couples — shared care logs, mood sync, appointments, kick counter, postpartum tracker, and birth plan, all synced in real time between partners via **CloudKit**. Shipped solo to the **App Store** in 2026.',
+    chips: ['SwiftUI', 'App Store', '0→1', 'Solo PM+Dev', 'CloudKit Sync'],
+    linkLabel: 'View on App Store →',
+    linkUrl: 'https://apps.apple.com/app/bump/id6743704801',
+    screenshots: [
+      { src: 'assets/img/bump-1.png', alt: 'Bump — Welcome screen' },
+      { src: 'assets/img/bump-2.png', alt: 'Bump — Journey onboarding' },
+      { src: 'assets/img/bump-3.png', alt: 'Bump — Week tracker and profile' },
+    ],
+  },
+  {
+    badge: 'GitHub',
+    name: 'Side Builds',
+    description: 'Automation scripts, n8n workflows, and Apps Script tooling. Proof that PM work extends beyond the roadmap — into code.',
+    chips: ['n8n', 'Apps Script', 'Automation', 'Intercom API'],
+    linkLabel: 'View GitHub →',
+    linkUrl: profile.githubUrl,
+    screenshots: [],
   },
 ];
 
-function setRichText(id, text) {
-  const el = document.getElementById(id);
-  if (el) el.innerHTML = highlightToHtml(text);
-}
+/* ─── Render helpers ───────────────────────────────────── */
 
-const setText = (id, text) => {
-  const el = document.getElementById(id);
-  if (el) el.textContent = text;
-};
+const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+const setHtml = (id, val) => { const el = document.getElementById(id); if (el) el.innerHTML = val; };
+const setHref = (id, url) => { const el = document.getElementById(id); if (el) el.href = url; };
 
-const setLink = (id, url) => {
-  const el = document.getElementById(id);
-  if (el) el.href = url;
-};
+setText('intro-name', profile.name);
+setText('intro-title', `${profile.title} · ${profile.location}`);
+setHtml('intro-bio', richText(profile.bio));
+setText('footer-text', `© ${new Date().getFullYear()} ${profile.name}`);
 
-setText("logo-name", profile.name);
-setRichText("headline", profile.headline);
-setRichText("short-bio", profile.shortBio);
-setText("footer-text", profile.footerText);
+[
+  ['nav-linkedin', profile.linkedinUrl],
+  ['nav-github', profile.githubUrl],
+  ['intro-linkedin', profile.linkedinUrl],
+  ['intro-github', profile.githubUrl],
+  ['intro-cv', profile.cvUrl],
+  ['footer-linkedin', profile.linkedinUrl],
+  ['footer-github', profile.githubUrl],
+  ['footer-cv', profile.cvUrl],
+].forEach(([id, url]) => setHref(id, url));
 
-setLink("linkedin-header-link", profile.linkedinUrl);
-setLink("github-header-link", profile.githubUrl);
-setLink("linkedin-main-link", profile.linkedinUrl);
-setLink("footer-linkedin", profile.linkedinUrl);
-setLink("footer-github", profile.githubUrl);
-setLink("footer-cv", profile.cvUrl);
-setLink("dailylegend-cta-hero", dailyLegendAppStoreUrl);
-
-const linkedInHandle = profile.linkedinUrl.replace(/\/$/, "").split("/").pop() || "";
-setLink(
-  "all-posts-link",
-  linkedInHandle ? `https://www.linkedin.com/in/${linkedInHandle}/recent-activity/all/` : profile.linkedinUrl
+setHtml(
+  'intro-tags',
+  introTags.map((t) => `<span>${escapeHtml(t)}</span>`).join('')
 );
 
-const cvDownload = document.getElementById("cv-download");
-if (cvDownload) cvDownload.href = profile.cvUrl;
+/* ─── Experience ───────────────────────────────────────── */
+setHtml(
+  'timeline',
+  experience
+    .map(
+      (job) => `
+      <li class="exp-item">
+        <div class="exp-meta">
+          <img class="exp-logo" src="${escapeHtml(job.logo)}" alt="${escapeHtml(job.company)} logo" width="40" height="40">
+          <span class="exp-company">${escapeHtml(job.company)}</span>
+          <span class="exp-period">${escapeHtml(job.period)}</span>
+        </div>
+        <div class="exp-body">
+          <h3 class="exp-role">${escapeHtml(job.role)}</h3>
+          <p class="exp-summary">${richText(job.summary)}</p>
+          ${
+            job.highlights.length
+              ? `<ul class="exp-bullets">${job.highlights.map((h) => `<li>${richText(h)}</li>`).join('')}</ul>`
+              : ''
+          }
+        </div>
+      </li>`
+    )
+    .join('')
+);
 
-document.getElementById("dailylegend-root").innerHTML = `
-  <article class="featured-card">
-    <div>
-      <p class="featured-kicker">Featured</p>
-      <h2 id="spotlight-heading" class="featured-title">${highlightToHtml("**DailyLegend**")}</h2>
-      <p class="featured-desc">${highlightToHtml(
-        "**iOS** · **concept → ship → iterate** — portfolio proof beside **Trip PM** work."
-      )}</p>
-      <div class="featured-chips">${dailyLegendKeywords
-        .map((k) => `<span>${escapeHtml(k)}</span>`)
-        .join("")}</div>
-    </div>
-    <div class="featured-cta">
-      <p class="featured-metric"><strong>Live</strong> App Store</p>
-      <a class="featured-link" href="${dailyLegendAppStoreUrl.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">View listing →</a>
-    </div>
-  </article>`;
+/* ─── Education ────────────────────────────────────────── */
+setHtml(
+  'education-list',
+  education
+    .map(
+      (e) => `
+      <li class="edu-item">
+        <span class="edu-year">${escapeHtml(e.year)}</span>
+        <div>
+          <p class="edu-school">${escapeHtml(e.school)}</p>
+          <p class="edu-degree">${escapeHtml(e.degree)}</p>
+          <p class="edu-detail">${escapeHtml(e.detail)}</p>
+        </div>
+      </li>`
+    )
+    .join('')
+);
 
-document.getElementById("hero-tags").innerHTML = heroFacts
-  .map((t) => `<li>${escapeHtml(t)}</li>`)
-  .join("");
+/* ─── Skills ───────────────────────────────────────────── */
+setHtml(
+  'skills-grid',
+  skills
+    .map(
+      (s) => `
+      <div class="skill-row">
+        <span class="skill-category">${escapeHtml(s.category)}</span>
+        <div class="skill-tags">
+          ${s.tags.map((t) => `<span class="skill-tag">${escapeHtml(t)}</span>`).join('')}
+        </div>
+      </div>`
+    )
+    .join('')
+);
 
-document.getElementById("hero-snapshot").innerHTML = heroSnapshot
-  .map(
-    (row) => `
-    <li>
-      <span class="stat-label">${escapeHtml(row.label)}</span>
-      <span class="stat-value">${highlightToHtml(row.text)}</span>
-    </li>`
-  )
-  .join("");
+/* ─── Work / Projects ──────────────────────────────────── */
+setHtml(
+  'projects-list',
+  projects
+    .map(
+      (p) => `
+      <div class="project-item">
+        <div class="project-meta">
+          <span class="project-badge">${escapeHtml(p.badge)}</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-name">${escapeHtml(p.name)}</h3>
+          <p class="project-desc">${richText(p.description)}</p>
+          <div class="project-chips">${p.chips.map((c) => `<span>${escapeHtml(c)}</span>`).join('')}</div>
+          <a class="project-link" href="${escapeHtml(p.linkUrl)}" target="_blank" rel="noreferrer">${escapeHtml(p.linkLabel)}</a>
+          ${
+            p.screenshots.length
+              ? `<div class="project-screens">${p.screenshots
+                  .map(
+                    (s) =>
+                      `<img class="project-screen" src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt)}" loading="lazy">`
+                  )
+                  .join('')}</div>`
+              : ''
+          }
+        </div>
+      </div>`
+    )
+    .join('')
+);
 
-document.getElementById("story-items").innerHTML = story
-  .map(
-    (item) => `
-    <article class="about-card">
-      <h3>${highlightToHtml(item.title)}</h3>
-      <p>${highlightToHtml(item.description)}</p>
-    </article>`
-  )
-  .join("");
+/* ─── Active nav on scroll ─────────────────────────────── */
+const sections = ['about', 'experience', 'education', 'skills', 'work'];
+const navAnchors = {};
+sections.forEach((id) => {
+  const a = document.querySelector(`.nav-links a[href="#${id}"]`);
+  if (a) navAnchors[id] = a;
+});
 
-document.getElementById("strength-list").innerHTML = strengths
-  .map(
-    (s) => `
-    <div class="signal-item">
-      <h4>${highlightToHtml(s.title)}</h4>
-      <p>${highlightToHtml(s.blurb)}</p>
-    </div>`
-  )
-  .join("");
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        Object.values(navAnchors).forEach((a) => a.removeAttribute('data-active'));
+        const a = navAnchors[entry.target.id];
+        if (a) a.setAttribute('data-active', '');
+      }
+    });
+  },
+  { rootMargin: '-30% 0px -60% 0px' }
+);
 
-document.getElementById("skill-chips").innerHTML = skillTags
-  .map((tag) => `<li>${highlightToHtml(tag)}</li>`)
-  .join("");
-
-document.getElementById("timeline").innerHTML = experience
-  .map(
-    (job) => `
-    <li class="exp-item">
-      <div class="exp-meta">
-        <span class="company">${escapeHtml(job.company)}</span>
-        ${escapeHtml(job.period)}
-      </div>
-      <div class="exp-body">
-        <h3 class="exp-role">${escapeHtml(job.role)}</h3>
-        <p class="exp-summary">${highlightToHtml(job.summary)}</p>
-        ${
-          job.highlights.length
-            ? `<ul class="exp-bullets">${job.highlights.map((h) => `<li>${highlightToHtml(h)}</li>`).join("")}</ul>`
-            : ""
-        }
-      </div>
-    </li>`
-  )
-  .join("");
-
-document.getElementById("education-list").innerHTML = educationItems
-  .map((e) => `<li><strong>${escapeHtml(e.bold)}</strong> ${highlightToHtml(e.detail)}</li>`)
-  .join("");
-
-document.getElementById("projects-list").innerHTML = portfolioCards
-  .map(
-    (project) => `
-    <article class="work-card">
-      <h3>${highlightToHtml(project.name)}</h3>
-      <p>${highlightToHtml(project.description)}</p>
-      <a href="${project.link.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">${escapeHtml(
-        project.linkLabel ?? "Open"
-      )}</a>
-    </article>`
-  )
-  .join("");
-
-document.getElementById("posts-list").innerHTML = posts
-  .map(
-    (post) => `
-    <article class="post-card">
-      <h3>${escapeHtml(post.title)}</h3>
-      <p>${escapeHtml(post.summary)}</p>
-      <a href="${post.url.replace(/"/g, "&quot;")}" target="_blank" rel="noreferrer">Read →</a>
-    </article>`
-  )
-  .join("");
+sections.forEach((id) => {
+  const el = document.getElementById(id);
+  if (el) observer.observe(el);
+});

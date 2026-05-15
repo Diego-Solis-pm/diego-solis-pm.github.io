@@ -1,0 +1,91 @@
+<svg width="200" height="420" viewBox="0 0 200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Phone body -->
+  <rect width="200" height="420" rx="34" fill="#090910"/>
+  <rect x="1.5" y="1.5" width="197" height="417" rx="32.5" stroke="#2d3748" stroke-width="1.5"/>
+
+  <!-- Side buttons -->
+  <rect x="0" y="110" width="3" height="32" rx="1.5" fill="#2d3748"/>
+  <rect x="0" y="152" width="3" height="52" rx="1.5" fill="#2d3748"/>
+  <rect x="197" y="128" width="3" height="52" rx="1.5" fill="#2d3748"/>
+
+  <!-- Dynamic island -->
+  <rect x="68" y="12" width="64" height="20" rx="10" fill="#1a202c"/>
+
+  <!-- Status bar - time -->
+  <rect x="16" y="15" width="28" height="6" rx="3" fill="#4a5568" opacity="0.6"/>
+  <!-- Status bar - icons -->
+  <rect x="155" y="15" width="12" height="6" rx="2" fill="#4a5568" opacity="0.5"/>
+  <rect x="170" y="15" width="8" height="6" rx="2" fill="#4a5568" opacity="0.5"/>
+  <rect x="181" y="15" width="6" height="6" rx="2" fill="#4a5568" opacity="0.5"/>
+
+  <!-- App name + date -->
+  <rect x="62" y="46" width="76" height="8" rx="4" fill="#e2e8f0" opacity="0.9"/>
+  <rect x="72" y="60" width="56" height="6" rx="3" fill="#4a5568" opacity="0.5"/>
+
+  <!-- Quote card -->
+  <rect x="14" y="80" width="172" height="188" rx="18" fill="#1a202c"/>
+
+  <!-- Quotation mark accent -->
+  <rect x="26" y="96" width="6" height="22" rx="3" fill="#2563eb" opacity="0.7"/>
+  <rect x="36" y="96" width="6" height="22" rx="3" fill="#2563eb" opacity="0.35"/>
+
+  <!-- Quote text lines -->
+  <rect x="26" y="130" width="148" height="7" rx="3.5" fill="#f7fafc" opacity="0.9"/>
+  <rect x="26" y="144" width="130" height="7" rx="3.5" fill="#f7fafc" opacity="0.75"/>
+  <rect x="26" y="158" width="110" height="7" rx="3.5" fill="#f7fafc" opacity="0.6"/>
+  <rect x="26" y="172" width="80" height="7" rx="3.5" fill="#f7fafc" opacity="0.4"/>
+
+  <!-- Author attribution -->
+  <rect x="26" y="196" width="80" height="5" rx="2.5" fill="#718096" opacity="0.6"/>
+
+  <!-- Divider -->
+  <rect x="26" y="216" width="148" height="1" fill="#2d3748"/>
+
+  <!-- Action buttons row -->
+  <rect x="26" y="228" width="36" height="28" rx="8" fill="#2d3748"/>
+  <rect x="42" y="236" width="4" height="12" rx="2" fill="#63b3ed"/>
+  <rect x="48" y="241" width="4" height="7" rx="2" fill="#63b3ed"/>
+
+  <rect x="70" y="228" width="36" height="28" rx="8" fill="#2d3748"/>
+  <rect x="80" y="235" width="16" height="14" rx="3" fill="#68d391" opacity="0.7"/>
+
+  <rect x="114" y="228" width="60" height="28" rx="8" fill="#2563eb"/>
+  <rect x="124" y="238" width="40" height="6" rx="3" fill="white" opacity="0.9"/>
+
+  <!-- Spotify mini player -->
+  <rect x="14" y="282" width="172" height="56" rx="14" fill="#121212"/>
+  <rect x="14" y="282" width="172" height="56" rx="14" stroke="#1DB954" stroke-width="1" opacity="0.3"/>
+
+  <!-- Spotify icon -->
+  <circle cx="38" cy="310" r="14" fill="#1DB954"/>
+  <ellipse cx="38" cy="307" rx="7" ry="4" stroke="white" stroke-width="1.5" fill="none"/>
+  <ellipse cx="38" cy="312" rx="5" ry="2.5" stroke="white" stroke-width="1.5" fill="none"/>
+  <ellipse cx="38" cy="316" rx="3" ry="1.5" stroke="white" stroke-width="1.5" fill="none"/>
+
+  <!-- Track info -->
+  <rect x="60" y="300" width="80" height="6" rx="3" fill="#f7fafc" opacity="0.85"/>
+  <rect x="60" y="312" width="56" height="5" rx="2.5" fill="#718096" opacity="0.6"/>
+
+  <!-- Playback controls -->
+  <rect x="152" y="303" width="14" height="6" rx="3" fill="#1DB954"/>
+  <rect x="152" y="313" width="14" height="6" rx="3" fill="#4a5568"/>
+
+  <!-- Progress bar -->
+  <rect x="60" y="325" width="96" height="3" rx="1.5" fill="#2d3748"/>
+  <rect x="60" y="325" width="38" height="3" rx="1.5" fill="#1DB954"/>
+
+  <!-- Tab bar -->
+  <rect x="14" y="352" width="172" height="50" rx="14" fill="#1a202c"/>
+  <!-- Tab icons (3 tabs) -->
+  <rect x="34" y="366" width="24" height="5" rx="2.5" fill="#2563eb"/>
+  <rect x="34" y="375" width="24" height="4" rx="2" fill="#2563eb" opacity="0.4"/>
+
+  <rect x="88" y="364" width="24" height="8" rx="4" fill="#4a5568" opacity="0.5"/>
+  <rect x="88" y="376" width="24" height="4" rx="2" fill="#4a5568" opacity="0.3"/>
+
+  <rect x="142" y="364" width="24" height="8" rx="4" fill="#4a5568" opacity="0.5"/>
+  <rect x="142" y="376" width="24" height="4" rx="2" fill="#4a5568" opacity="0.3"/>
+
+  <!-- Home indicator -->
+  <rect x="72" y="410" width="56" height="4" rx="2" fill="#4a5568" opacity="0.5"/>
+</svg>

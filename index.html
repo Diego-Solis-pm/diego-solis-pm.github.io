@@ -4,120 +4,96 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Diego Solís — Product Manager</title>
-    <meta
-      name="description"
-      content="Diego Solís — Trip Experience PM at Getaround. DailyLegend, Nebesta AI CS, ops-informed product work."
-    />
+    <meta name="description" content="Diego Solís — Product Manager at Getaround. Trip Experience squad, DailyLegend iOS app, Nebesta AI CS automation." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#about">Skip to content</a>
 
-    <div class="page-glow" aria-hidden="true"></div>
-
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="logo" href="#top" id="logo-name">Diego Solís</a>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#about">About</a>
-        </nav>
-        <div class="header-actions">
-          <a id="github-header-link" href="#" target="_blank" rel="noreferrer">GitHub</a>
-          <a id="linkedin-header-link" class="link-accent" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+    <nav class="site-nav" id="site-nav">
+      <div class="nav-inner">
+        <a class="nav-brand" href="#about">Diego Solís</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#work">Work</a></li>
+        </ul>
+        <div class="nav-social">
+          <a id="nav-linkedin" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a id="nav-github" href="#" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </div>
-    </header>
+    </nav>
 
-    <section class="hero" id="top">
-      <div class="container hero-inner">
-        <p class="status-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span class="eyebrow">Product · Paris · Open to PM roles</span>
-        </p>
-        <h1 id="headline" class="hero-title">Trip Experience PM at Getaround.</h1>
-        <p id="short-bio" class="hero-lead"></p>
-
-        <ul class="hero-stats" id="hero-snapshot" aria-label="Key metrics"></ul>
-
-        <ul class="hero-tags" id="hero-tags" aria-label="Tags"></ul>
-
-        <div class="hero-actions">
-          <a id="linkedin-main-link" class="btn btn-primary" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a id="cv-download" class="btn btn-ghost" href="#" download="Diego-Solis-CV.pdf">CV</a>
-          <a id="dailylegend-cta-hero" class="btn btn-ghost" href="#" target="_blank" rel="noreferrer">DailyLegend ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <main id="main">
-      <section id="work" class="section">
-        <div class="container">
-          <header class="section-label">
-            <span class="section-num">01</span>
-            <h2 class="section-title">Selected work</h2>
-          </header>
-          <div id="dailylegend-root" class="featured-work"></div>
-          <div id="projects-list" class="work-grid"></div>
+    <main>
+      <!-- About / Hero -->
+      <section id="about" class="section intro-section">
+        <div class="container intro-inner">
+          <img class="intro-avatar" src="assets/img/diego-photo.png" alt="Diego Solís">
+          <div class="intro-content">
+            <div class="intro-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="intro-status-text">Open to PM roles · Paris</span>
+            </div>
+            <h1 class="intro-name" id="intro-name">Diego Solís</h1>
+            <p class="intro-title" id="intro-title">Product Manager</p>
+            <p class="intro-bio" id="intro-bio"></p>
+            <div class="intro-actions">
+              <a id="intro-linkedin" class="btn btn-primary" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a id="intro-github" class="btn btn-outline" href="#" target="_blank" rel="noreferrer">GitHub</a>
+              <a id="intro-cv" class="btn btn-outline" href="#" target="_blank" rel="noreferrer">Download CV</a>
+            </div>
+            <div class="intro-tags" id="intro-tags" aria-label="Key facts"></div>
+          </div>
         </div>
       </section>
 
+      <!-- Experience -->
       <section id="experience" class="section">
         <div class="container">
-          <header class="section-label">
-            <span class="section-num">02</span>
-            <h2 class="section-title">Experience</h2>
-          </header>
+          <h2 class="section-heading">Experience</h2>
           <ol id="timeline" class="exp-list"></ol>
-          <div class="edu-row">
-            <span class="edu-label">Education</span>
-            <ul id="education-list" class="edu-list"></ul>
-          </div>
         </div>
       </section>
 
-      <section id="about" class="section">
-        <div class="container about-grid">
-          <header class="section-label">
-            <span class="section-num">03</span>
-            <h2 class="section-title">About</h2>
-          </header>
-          <div id="story-items" class="about-cards"></div>
-          <div class="about-side">
-            <div id="strength-list" class="signal-list"></div>
-            <ul id="skill-chips" class="tag-cloud" aria-label="Keywords"></ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="linkedin-section" class="section section-last">
+      <!-- Education -->
+      <section id="education" class="section section-alt">
         <div class="container">
-          <header class="section-label section-label-row">
-            <div>
-              <span class="section-num">04</span>
-              <h2 class="section-title">Writing</h2>
-            </div>
-            <a id="all-posts-link" class="text-link" href="#" target="_blank" rel="noreferrer">All posts →</a>
-          </header>
-          <div id="posts-list" class="posts-row"></div>
+          <h2 class="section-heading">Education</h2>
+          <ul id="education-list" class="edu-list"></ul>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-heading">Skills</h2>
+          <div id="skills-grid" class="skills-grid"></div>
+        </div>
+      </section>
+
+      <!-- Work -->
+      <section id="work" class="section section-alt">
+        <div class="container">
+          <h2 class="section-heading">Work</h2>
+          <p class="section-sub">Side projects and shipped products.</p>
+          <div id="projects-list" class="projects-list"></div>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
+    <footer class="site-footer">
       <div class="container footer-inner">
         <p id="footer-text"></p>
         <div class="footer-links">
           <a id="footer-linkedin" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
           <a id="footer-github" href="#" target="_blank" rel="noreferrer">GitHub</a>
-          <a id="footer-cv" href="#">CV</a>
+          <a id="footer-cv" href="#" target="_blank" rel="noreferrer">CV</a>
         </div>
       </div>
     </footer>
